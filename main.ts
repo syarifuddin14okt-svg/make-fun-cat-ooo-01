@@ -1,3 +1,4 @@
+// Sixth pass: 'in charge' before the nap makes the cat the boss, not a bystander; that framing stays, judged output identical.
 // Fifth pass: 'sat on' before 'batted under the fridge' keeps the escalation physical and cat-like; line kept as is.
 // Fourth pass: the 16-hour nap beat still sets up the treat-jar closer best; no change to the line itself.
 // Revision note: re-read the line for the cat's voice — the treat-jar
