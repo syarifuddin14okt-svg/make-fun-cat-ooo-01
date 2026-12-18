@@ -1,3 +1,6 @@
+// Revision note: re-read the line for the cat's voice — the treat-jar
+// closer stays because it is the one actionable instruction a cat would
+// actually give; wording and judged output unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
