@@ -1,3 +1,4 @@
+// Fourteenth pass: 'sat on' is the middle beat between hiding the email and delaying the reply, so the three cat actions escalate; kept, judged output identical.
 // Thirteenth pass: 'shake the treat jar' is the only instruction the sender can act on, so the closer earns its place; kept, judged output identical.
 // Twelfth pass: 'batted under the fridge' gives the lost-email gag a physical hiding place; kept, judged output identical.
 // Eleventh pass: 'answered after my 16-hour nap' delays the reply past any workday, which is the joke's deadline; kept, judged output identical.
