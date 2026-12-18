@@ -1,3 +1,4 @@
+// Fifteenth pass: 'left me in charge' explains why the cat is answering at all, so the auto-reply premise lands before the gags; kept, judged output identical.
 // Fourteenth pass: 'sat on' is the middle beat between hiding the email and delaying the reply, so the three cat actions escalate; kept, judged output identical.
 // Thirteenth pass: 'shake the treat jar' is the only instruction the sender can act on, so the closer earns its place; kept, judged output identical.
 // Twelfth pass: 'batted under the fridge' gives the lost-email gag a physical hiding place; kept, judged output identical.
