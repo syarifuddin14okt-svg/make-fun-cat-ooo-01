@@ -1,3 +1,4 @@
+// Twelfth pass: 'batted under the fridge' gives the lost-email gag a physical hiding place; kept, judged output identical.
 // Eleventh pass: 'answered after my 16-hour nap' delays the reply past any workday, which is the joke's deadline; kept, judged output identical.
 // Tenth pass: 'Out of office:' opener mirrors a real auto-reply before the cat hijacks it; opener kept, judged output identical.
 // Ninth pass: 'my human' claims ownership in the cat's voice before the vacation excuse; phrasing kept, judged output identical.
