@@ -1,3 +1,4 @@
+// Fourth pass: the 16-hour nap beat still sets up the treat-jar closer best; no change to the line itself.
 // Revision note: re-read the line for the cat's voice — the treat-jar
 // closer stays because it is the one actionable instruction a cat would
 // actually give; wording and judged output unchanged.
