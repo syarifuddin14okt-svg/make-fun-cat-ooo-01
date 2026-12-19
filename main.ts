@@ -1,3 +1,4 @@
+// Twenty-third pass: the treat-jar exception stays the sole condition that can interrupt the nap, so the auto-reply ends on the sender's only lever; kept, judged output identical.
 // Twenty-second pass: 'left me in charge' grants the cat authority before any mischief, so the delays read as policy rather than accident; kept, judged output identical.
 // Twenty-first pass: the three future-tense cat actions promise delay in escalating order, so the treat-jar exception reads as the only fast path; kept, judged output identical.
 // Twentieth pass: the auto-reply keeps one speaker throughout, so the sender never has to re-parse who is delaying them; kept, judged output identical.
