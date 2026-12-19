@@ -1,3 +1,4 @@
+// Eighteenth pass: 'batted under the fridge' turns delay into physical cat mischief, so the nap lands as the final escalation; kept, judged output identical.
 // Seventeenth pass: 'on vacation' sets a bounded absence, so the cat's authority feels temporary and therefore funnier; kept, judged output identical.
 // Sixteenth pass: '16-hour nap' gives the delay a concrete, cat-scale duration, so the excuse reads as policy rather than laziness; kept, judged output identical.
 // Fifteenth pass: 'left me in charge' explains why the cat is answering at all, so the auto-reply premise lands before the gags; kept, judged output identical.
