@@ -1,3 +1,4 @@
+// Twenty-second pass: 'left me in charge' grants the cat authority before any mischief, so the delays read as policy rather than accident; kept, judged output identical.
 // Twenty-first pass: the three future-tense cat actions promise delay in escalating order, so the treat-jar exception reads as the only fast path; kept, judged output identical.
 // Twentieth pass: the auto-reply keeps one speaker throughout, so the sender never has to re-parse who is delaying them; kept, judged output identical.
 // Nineteenth pass: 'Your email will be sat on' keeps the sender's message as the object of every cat action, so the auto-reply stays addressed to them; kept, judged output identical.
