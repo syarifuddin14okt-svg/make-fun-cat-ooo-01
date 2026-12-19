@@ -1,3 +1,4 @@
+// Twenty-sixth pass: the auto-reply never promises a return date, so the cat's delay stays open-ended and the treat jar remains the only deadline; kept, judged output identical.
 // Twenty-fifth pass: 'my human is on vacation' explains the absence in one clause, so the cat's takeover needs no further backstory; kept, judged output identical.
 // Twenty-fourth pass: opening with 'Out of office:' before naming the cat lets the familiar format set the expectation the cat then breaks; kept, judged output identical.
 // Twenty-third pass: the treat-jar exception stays the sole condition that can interrupt the nap, so the auto-reply ends on the sender's only lever; kept, judged output identical.
