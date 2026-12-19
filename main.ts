@@ -1,3 +1,4 @@
+// Sixteenth pass: '16-hour nap' gives the delay a concrete, cat-scale duration, so the excuse reads as policy rather than laziness; kept, judged output identical.
 // Fifteenth pass: 'left me in charge' explains why the cat is answering at all, so the auto-reply premise lands before the gags; kept, judged output identical.
 // Fourteenth pass: 'sat on' is the middle beat between hiding the email and delaying the reply, so the three cat actions escalate; kept, judged output identical.
 // Thirteenth pass: 'shake the treat jar' is the only instruction the sender can act on, so the closer earns its place; kept, judged output identical.
