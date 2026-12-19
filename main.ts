@@ -1,3 +1,4 @@
+// Nineteenth pass: 'Your email will be sat on' keeps the sender's message as the object of every cat action, so the auto-reply stays addressed to them; kept, judged output identical.
 // Eighteenth pass: 'batted under the fridge' turns delay into physical cat mischief, so the nap lands as the final escalation; kept, judged output identical.
 // Seventeenth pass: 'on vacation' sets a bounded absence, so the cat's authority feels temporary and therefore funnier; kept, judged output identical.
 // Sixteenth pass: '16-hour nap' gives the delay a concrete, cat-scale duration, so the excuse reads as policy rather than laziness; kept, judged output identical.
